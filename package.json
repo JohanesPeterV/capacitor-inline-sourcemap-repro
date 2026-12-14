@@ -1,0 +1,16 @@
+{
+  "name": "trail-notes",
+  "private": true,
+  "scripts": {
+    "build": "terser notes.js -o www/app.js --source-map \"url='./app.js.map',includeSources\""
+  },
+  "dependencies": {
+    "@capacitor/android": "9.2.0",
+    "@capacitor/core": "9.2.0",
+    "@capacitor/ios": "9.2.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "9.2.0",
+    "terser": "5.51.4"
+  }
+}
